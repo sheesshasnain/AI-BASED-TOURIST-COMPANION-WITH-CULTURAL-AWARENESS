@@ -1,0 +1,10 @@
+badshahi_mosque
+data_darbar
+dehli_gate
+eiffel_tower
+gpo
+lahore_museum
+lahore_railway_station
+minar_e_pakistan
+shahi_qila
+wazir_khan_mosque
